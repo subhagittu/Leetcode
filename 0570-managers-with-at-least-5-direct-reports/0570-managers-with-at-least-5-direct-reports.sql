@@ -1,7 +1,1 @@
-SELECT name 
-FROM Employee 
-WHERE id IN (
-    SELECT managerId 
-    FROM Employee 
-    GROUP BY managerId 
-    HAVING COUNT(*) >= 5)
+SELECT name from EMPLOYEE where id in (SELECT managerID from EMPLOYEE group by managerID having count(managerID)>=5);
