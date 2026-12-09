@@ -1,7 +1,2 @@
 # Write your MySQL query statement below
-select MAX(num) as num
-from MyNumbers
-where num in(select num 
-            from MyNumbers 
-            group by num 
-            having count(*)=1);
+select max(num) as num from mynumbers where num in (select num from mynumbers group by num having count(*) = 1); 
