@@ -1,2 +1,2 @@
-# Write your MySQL query statement below
-SELECT p.product_name, sum(o.unit) as unit from products p join orders o on p.product_id = o.product_id where month(o.order_date) = '02' and year(o.order_date) = '2020' group by p.product_id having sum(o.unit) >= 100 ;
+/* Write your PL/SQL query statement below */
+select p.product_name, sum(o.unit) as unit from products p join orders o on o.product_id = p.product_id where TO_CHAR(o.order_date,'MM') = '02' and TO_CHAR(o.order_date,'YYYY') = '2020'   group by p.product_id, p.product_name having sum(o.unit) >= 100;
