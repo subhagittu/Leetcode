@@ -170,6 +170,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/subhagittu/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/subhagittu/Leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/subhagittu/Leetcode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/subhagittu/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/subhagittu/Leetcode/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/subhagittu/Leetcode/tree/master/0633-sum-of-square-numbers) |
@@ -961,4 +962,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/subhagittu/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/subhagittu/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
