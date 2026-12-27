@@ -3,7 +3,7 @@ class Solution(object):
         """
         :type haystack: str
         :type needle: str
-        :rtype: int
+        :rtype: int. 
         """
         pos1 = haystack.find(needle)
         return pos1 
