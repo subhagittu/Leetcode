@@ -6,4 +6,4 @@ class Solution(object):
         :rtype: int
         """
         pos1 = haystack.find(needle)
-        return pos1
+        return pos1 
