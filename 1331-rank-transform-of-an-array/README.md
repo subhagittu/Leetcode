@@ -1,5 +1,5 @@
 <h2><a href="https://leetcode.com/problems/rank-transform-of-an-array">1256. Rank Transform of an Array</a></h2><h3>Easy</h3><hr><p>Given an array of integers&nbsp;<code>arr</code>, replace each element with its rank.</p>
-
+  
 <p>The rank represents how large the element is. The rank has the following rules:</p>
 
 <ul>
